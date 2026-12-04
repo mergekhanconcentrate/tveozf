@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "start": "2015-01-01",
+    "end": "2024-12-31",
+    "seed": 42,
+    "provider": "sample",
+    "model_type": "ridge",
+    "portfolio_method": "mean_variance",
+    "rebalance": "monthly"
+  },
+  "data": {
+    "n_symbols": 160,
+    "n_dates": 2609,
+    "date_min": "2015-01-01",
+    "date_max": "2024-12-31",
+    "n_industries": 11,
+    "industries": [
+      "Communication Services",
+      "Consumer Discretionary",
+      "Consumer Staples",
+      "Energy",
+      "Financials",
+      "Health Care",
+      "Industrials",
+      "Information Technology",
+      "Materials",
+      "Real Estate",
+      "Utilities"
+    ],
+    "etl_symbols": 160
+  },
+  "factors": {
+    "n_factors": 42,
+    "top10": {
+      "6": {
+        "ic_mean": 0.0612249089,
+        "rank_ic_mean": 0.0556210588,
+        "icir": 0.2476023167,
+        "ic_std": 0.2472711472,
+        "t_stat": 2.5477110425
+      },
+      "2": {
+        "ic_mean": 0.0492032615,
+        "rank_ic_mean": 0.0474292508,
+        "icir": 0.2526258094,
+        "ic_std": 0.1947673583,
+        "t_stat": 2.6807209306
+      },
+      "14": {
+        "ic_mean": 0.0558010971,
+        "rank_ic_mean": 0.0473503546,
+        "icir": 0.2220497883,
+        "ic_std": 0.2512999337,
+        "t_stat": 2.1288724939
+      },
+      "4": {
+        "ic_mean": 0.050010557,
+        "rank_ic_mean": 0.0462688934,
+        "icir": 0.2601578465,
+        "ic_std": 0.1922315919,
+        "t_stat": 2.6434461833
+      },
+      "7": {
+        "ic_mean": 0.0473923888,
+        "rank_ic_mean": 0.0460119075,
+        "icir": 0.2256243845,
+        "ic_std": 0.2100499417,
+        "t_stat": 2.4837074271
+      },
+      "3": {
+        "ic_mean": 0.0495817321,
+        "rank_ic_mean": 0.0457996615,
+        "icir": 0.2585757967,
+        "ic_std": 0.1917493159,
+        "t_stat": 2.6468865554
+      },
+      "9": {
+        "ic_mean": 0.0477471075,
+        "rank_ic_mean": 0.0457345109,
+        "icir": 0.2234745539,
+        "ic_std": 0.2136579163,
+        "t_stat": 2.4491205345
+      },
+      "8": {
+        "ic_mean": 0.0437913876,
+        "rank_ic_mean": 0.0429322268,
+        "icir": 0.221562736,
+        "ic_std": 0.1976478013,
+        "t_stat": 2.4498947098
+      },
+      "1": {
+        "ic_mean": 0.0442685255,
+        "rank_ic_mean": 0.0407502528,
+        "icir": 0.2955930587,
+        "ic_std": 0.1497617221,
+        "t_stat": 2.9624100603
+      },
+      "10": {
+        "ic_mean": 0.0459376252,
+        "rank_ic_mean": 0.0401083875,
+        "icir": 0.2542485538,
+        "ic_std": 0.1806799864,
+        "t_stat": 2.3722100926
+      }
+    },
+    "bottom5": {
+      "15": {
+        "ic_mean": -0.0077031285,
+        "rank_ic_mean": -0.0174990077,
+        "icir": -0.0840721792,
+        "ic_std": 0.0916251791,
+        "t_stat": -2.0953850402
+      },
+      "0": {
+        "ic_mean": -0.0298296089,
+        "rank_ic_mean": -0.0283295458,
+        "icir": -0.3173797021,
+        "ic_std": 0.0939871349,
+        "t_stat": -3.5772754426
+      },
+      "22": {
+        "ic_mean": -0.0433780422,
+        "rank_ic_mean": -0.0355758158,
+        "icir": -0.14960272,
+        "ic_std": 0.289954903,
+        "t_stat": -1.3789784507
+      },
+      "11": {
+        "ic_mean": -0.0567292663,
+        "rank_ic_mean": -0.0483329387,
+        "icir": -0.2259819349,
+        "ic_std": 0.2510345189,
+        "t_stat": -2.1783567698
+      },
+      "41": {
+        "ic_mean": null,
+        "rank_ic_mean": null,
+        "icir": null,
+        "ic_std": null,
+        "t_stat": null
+      }
+    },
+    "best": "6",
+    "best_rank_ic": 0.055621,
+    "worst": "41",
+    "median_abs_rank_ic": 0.02833,
+    "n_positive_ic": 29
+  },
+  "model": {
+    "summary": {
+      "model": "ridge",
+      "rank_ic_mean": 0.04651,
+      "rank_ic_std": 0.216796,
+      "icir": 0.214531,
+      "t_stat": 1.840117,
+      "positive_ic_ratio": 0.578641,
+      "n_periods": 1545.0,
+      "turnover": 0.115274,
+      "ann_long_short": 0.073383,
+      "long_short_ir": 0.126456,
+      "hit_ratio": 0.58123,
+      "top_quantile_return": -0.000174,
+      "bottom_quantile_return": -0.006289,
+      "long_short_spread": 0.006115
+    },
+    "quantile_returns": {
+      "q1": null,
+      "q2": null,
+      "q3": null,
+      "q4": null,
+      "q5": null
+    },
+    "ic_series_len": 1545
+  },
+  "risk": {
+    "r_squared": 0.499112,
+    "n_factors": 17,
+    "factor_names": [
+      "market",
+      "size",
+      "value",
+      "momentum",
+      "volatility",
+      "liquidity",
+      "quality",
+      "ind_Consumer Discretionary",
+      "ind_Consumer Staples",
+      "ind_Energy",
+      "ind_Financials",
+      "ind_Health Care",
+      "ind_Industrials",
+      "ind_Information Technology",
+      "ind_Materials",
+      "ind_Real Estate",
+      "ind_Utilities"
+    ],
+    "portfolio_vol_ann": 1.706629,
+    "euler_identity_gap": 0.0,
+    "top_risk_contributors": {
+      "SIM0005": 0.006128,
+      "SIM0018": 0.005359,
+      "SIM0139": 0.005185,
+      "SIM0055": 0.005126,
+      "SIM0083": 0.004996,
+      "SIM0031": 0.004916,
+      "SIM0137": 0.004843,
+      "SIM0150": 0.004658
+    },
+    "factor_risk_share": {
+      "market": 0.652676,
+      "size": 0.269073,
+      "value": 0.112194,
+      "momentum": 0.165724,
+      "volatility": 0.816022,
+      "liquidity": -0.214319,
+      "quality": 0.109342,
+      "ind_Consumer Discretionary": 0.054035,
+      "ind_Consumer Staples": 0.06501,
+      "ind_Energy": 0.076449,
+      "ind_Financials": 0.049013,
+      "ind_Health Care": 0.034946,
+      "ind_Industrials": 0.015406,
+      "ind_Information Technology": 0.101341,
+      "ind_Materials": 0.071517,
+      "ind_Real Estate": 0.029685,
+      "ind_Utilities": 0.105888
+    }
+  },
+  "backtest": {
+    "metrics": {
+      "start": "2019-01-01",
+      "end": "2024-12-31",
+      "n_periods": 1566.0,
+      "years": 6.214286,
+      "periods_per_year": 252.0,
+      "total_return": 0.052008,
+      "cagr": 0.008192,
+      "ann_vol": 0.10748,
+      "ann_downside_dev": 0.075855,
+      "sharpe": 0.12962,
+      "sortino": 0.183659,
+      "calmar": 0.042913,
+      "max_drawdown": -0.190898,
+      "max_drawdown_date": "2020-12-31",
+      "max_drawdown_duration_days": 1065.0,
+      "var_95": -0.010924,
+      "cvar_95": -0.01643,
+      "skew": -0.00136,
+      "kurtosis": 3.436244,
+      "best_period": 0.037599,
+      "worst_period": -0.034924,
+      "positive_period_share": 0.427842,
+      "avg_period_return": 5.5e-05,
+      "hit_rate": 0.427842,
+      "avg_turnover": 0.191267,
+      "cost_drag_ann": 0.001444,
+      "benchmark_return": -0.267025,
+      "benchmark_cagr": -0.04876,
+      "benchmark_vol": 0.241829,
+      "active_return": 0.319032,
+      "beta": 0.371263,
+      "alpha_ann": 0.021633,
+      "correlation": 0.835341,
+      "r_squared": 0.697795,
+      "tracking_error": 0.163123,
+      "information_ratio": 0.212566,
+      "up_capture": 0.388454,
+      "down_capture": 0.37303,
+      "treynor": 0.037525,
+      "gross_total_return": 0.061539,
+      "gross_cagr": 0.009656,
+      "gross_ann_vol": 0.107485,
+      "gross_sharpe": 0.143122,
+      "gross_sortino": 0.202939,
+      "gross_calmar": 0.050831,
+      "gross_max_drawdown": -0.189971,
+      "cost_drag_cagr": 0.001464,
+      "gross_benchmark_cagr": -0.04876
+    },
+    "diagnostics": {
+      "n_rebalances": 60.0,
+      "n_skipped_rebalances": 1.0,
+      "n_unexecuted_signals": 0.0,
+      "n_trades": 1855.0,
+      "total_costs": 87055.875715,
+      "cost_drag_ann": 0.001444,
+      "avg_turnover": 0.191267,
+      "avg_holdings": 23.741379,
+      "avg_gross_exposure": 0.652676,
+      "execution_lag_days": 1.0,
+      "rebalance": "monthly"
+    },
+    "n_days": 1566,
+    "n_trades": 1855,
+    "total_costs": 87055.875715,
+    "initial_capital": 10000000.0,
+    "final_equity": 10520075.619321,
+    "avg_holdings": 23.741379
+  },
+  "brinson": {
+    "allocation": 6.2e-05,
+    "selection": 0.000132,
+    "interaction": 3.3e-05,
+    "total_active": 0.000195,
+    "sum_of_terms": 0.000227,
+    "approximation_gap": 3.1e-05,
+    "by_sector": [
+      {
+        "sector": "Information Technology",
+        "portfolio_weight": 0.1013409988,
+        "benchmark_weight": 0.1406324152,
+        "allocation": -1.9878e-06,
+        "selection": 3.44202e-05,
+        "interaction": 1.00338e-05,
+        "active": 3.38286e-05
+      },
+      {
+        "sector": "Financials",
+        "portfolio_weight": 0.0490134438,
+        "benchmark_weight": 0.0877628638,
+        "allocation": 2.1312e-05,
+        "selection": 1.30369e-05,
+        "interaction": 5.8616e-06,
+        "active": 2.94481e-05
+      },
+      {
+        "sector": "Health Care",
+        "portfolio_weight": 0.0349460911,
+        "benchmark_weight": 0.0627676053,
+        "allocation": 1.03511e-05,
+        "selection": 1.1329e-05,
+        "interaction": 6.3608e-06,
+        "active": 2.7793e-05
+      },
+      {
+        "sector": "Consumer Staples",
+        "portfolio_weight": 0.0650096332,
+        "benchmark_weight": 0.1181825275,
+        "allocation": 3.9962e-06,
+        "selection": 2.43006e-05,
+        "interaction": 8.32e-07,
+        "active": 2.40121e-05
+      },
+      {
+        "sector": "Communication Services",
+        "portfolio_weight": 0.0493856988,
+        "benchmark_weight": 0.1035228995,
+        "allocation": 1.20488e-05,
+        "selection": 9.8537e-06,
+        "interaction": -4.9731e-06,
+        "active": 2.17239e-05
+      },
+      {
+        "sector": "Materials",
+        "portfolio_weight": 0.0715169846,
+        "benchmark_weight": 0.0793635503,
+        "allocation": 1.0659e-06,
+        "selection": 1.2829e-05,
+        "interaction": 5.725e-06,
+        "active": 1.60538e-05
+      },
+      {
+        "sector": "Consumer Discretionary",
+        "portfolio_weight": 0.0540349708,
+        "benchmark_weight": 0.1038287579,
+        "allocation": -2.4207e-06,
+        "selection": 1.23626e-05,
+        "interaction": 1.0376e-05,
+        "active": 1.31743e-05
+      },
+      {
+        "sector": "Real Estate",
+        "portfolio_weight": 0.0296851148,
+        "benchmark_weight": 0.0331413409,
+        "allocation": 1.026e-07,
+        "selection": 4.6425e-06,
+        "interaction": 7.5481e-06,
+        "active": 8.1959e-06
+      },
+      {
+        "sector": "Industrials",
+        "portfolio_weight": 0.0154055263,
+        "benchmark_weight": 0.0351024493,
+        "allocation": 1.76716e-05,
+        "selection": -7.6597e-06,
+        "interaction": -1.37352e-05,
+        "active": 7.6879e-06
+      },
+      {
+        "sector": "Energy",
+        "portfolio_weight": 0.0764490731,
+        "benchmark_weight": 0.1074049035,
+        "allocation": 5.3754e-06,
+        "selection": 2.6702e-06,
+        "interaction": -2.8419e-06,
+        "active": 6.9368e-06
+      },
+      {
+        "sector": "Utilities",
+        "portfolio_weight": 0.1058883759,
+        "benchmark_weight": 0.1282906868,
+        "allocation": -5.8967e-06,
+        "selection": 1.39167e-05,
+        "interaction": 8.1853e-06,
+        "active": 6.437e-06
+      }
+    ]
+  },
+  "factor_attribution": {
+    "r_squared": 0.886018,
+    "n_observations": 1566,
+    "residual_mean": -0.0,
+    "betas": {
+      "market": -0.518845,
+      "size": -0.818336,
+      "value": -0.053564,
+      "momentum": -0.064086,
+      "volatility": 0.474878,
+      "liquidity": -0.382644,
+      "quality": -0.138516,
+      "ind_Consumer Discretionary": -0.099751,
+      "ind_Consumer Staples": -0.051951,
+      "ind_Energy": -0.002873,
+      "ind_Financials": -0.018433,
+      "ind_Health Care": -0.005919,
+      "ind_Industrials": -0.009004,
+      "ind_Information Technology": -0.055381,
+      "ind_Materials": -0.076768,
+      "ind_Real Estate": -0.016597,
+      "ind_Utilities": -0.102931
+    },
+    "attributed_return": {
+      "market": 2.2e-05,
+      "size": 9.5e-05,
+      "value": -0.0,
+      "momentum": -9e-06,
+      "volatility": -1e-06,
+      "liquidity": 1e-06,
+      "quality": -2e-06,
+      "ind_Consumer Discretionary": -7e-06,
+      "ind_Consumer Staples": -8e-06,
+      "ind_Energy": -1e-06,
+      "ind_Financials": 4e-06,
+      "ind_Health Care": 0.0,
+      "ind_Industrials": 7e-06,
+      "ind_Information Technology": -1e-05,
+      "ind_Materials": -2.3e-05,
+      "ind_Real Estate": -4e-06,
+      "ind_Utilities": -5.1e-05
+    },
+    "t_stats": {
+      "intercept": 1.405553,
+      "market": -23.664354,
+      "size": -25.780729,
+      "value": -1.075417,
+      "momentum": -0.748458,
+      "volatility": 4.745381,
+      "liquidity": -4.029013,
+      "quality": -2.50878,
+      "ind_Consumer Discretionary": -8.585737,
+      "ind_Consumer Staples": -5.882517,
+      "ind_Energy": -0.273196,
+      "ind_Financials": -1.534694,
+      "ind_Health Care": -0.568573,
+      "ind_Industrials": -0.931733,
+      "ind_Information Technology": -4.963765,
+      "ind_Materials": -5.449217,
+      "ind_Real Estate": -1.986667,
+      "ind_Utilities": -10.977816
+    }
+  },
+  "regime": {
+    "label_counts": {
+      "Bear/HighVol": 688,
+      "Bull/LowVol": 616,
+      "Bear/LowVol": 594,
+      "Bull/HighVol": 585
+    },
+    "stats": {
+      "Bull/LowVol": {
+        "n_days": 184,
+        "ann_return": 0.15146478576517963,
+        "ann_vol": 0.09437591689085843,
+        "sharpe": 1.5416293009956592
+      },
+      "Bull/HighVol": {
+        "n_days": 429,
+        "ann_return": 0.23958783864170874,
+        "ann_vol": 0.1242160785954834,
+        "sharpe": 1.791679415003541
+      },
+      "Bear/LowVol": {
+        "n_days": 392,
+        "ann_return": -0.06945788392507046,
+        "ann_vol": 0.06350413420689974,
+        "sharpe": -1.101737746912566
+      },
+      "Bear/HighVol": {
+        "n_days": 561,
+        "ann_return": -0.1283993550446828,
+        "ann_vol": 0.1204464122055982,
+        "sharpe": -1.080411712592891
+      }
+    }
+  },
+  "stress": {
+    "market_drawdown_10pct": {
+      "pnl_pct": -0.065268,
+      "shock": {
+        "market": -0.1
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    },
+    "momentum_crash_2sigma": {
+      "pnl_pct": -0.013578,
+      "shock": {
+        "momentum": -0.081933
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    },
+    "value_selloff_5pct": {
+      "pnl_pct": -0.00561,
+      "shock": {
+        "value": -0.05
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    },
+    "volatility_spike_3sigma": {
+      "pnl_pct": 0.087475,
+      "shock": {
+        "volatility": 0.107197
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    },
+    "quality_rotation_5pct": {
+      "pnl_pct": 0.005467,
+      "shock": {
+        "quality": 0.05
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    },
+    "liquidity_dryup_2sigma": {
+      "pnl_pct": 0.008788,
+      "shock": {
+        "liquidity": -0.041002
+      },
+      "factor_exposure": {
+        "market": 0.652676,
+        "size": 0.269073,
+        "value": 0.112194,
+        "momentum": 0.165724,
+        "volatility": 0.816022,
+        "liquidity": -0.214319,
+        "quality": 0.109342,
+        "ind_Consumer Discretionary": 0.054035,
+        "ind_Consumer Staples": 0.06501,
+        "ind_Energy": 0.076449,
+        "ind_Financials": 0.049013,
+        "ind_Health Care": 0.034946,
+        "ind_Industrials": 0.015406,
+        "ind_Information Technology": 0.101341,
+        "ind_Materials": 0.071517,
+        "ind_Real Estate": 0.029685,
+        "ind_Utilities": 0.105888
+      }
+    }
+  },
+  "report_path": "research/reports/research_report.html"
+}
